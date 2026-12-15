@@ -1610,17 +1610,6 @@
         "createdAt": "2026-03-17T01:06:13.000000Z"
     },
     {
-        "id": "432dab3c-34d1-4d31-8453-15274e822b55",
-        "title": "ASTG NASA",
-        "url": "https://astg.pages.smce.nasa.gov/website/python/",
-        "description": "",
-        "category": "EDUCATION",
-        "tags": [
-            "education"
-        ],
-        "createdAt": "2026-03-17T01:06:13.000000Z"
-    },
-    {
         "id": "8f846308-7a6e-412b-8ea8-438e194554e0",
         "title": "Avanza Tech",
         "url": "https://www.avanzatech.co/",
@@ -1684,17 +1673,6 @@
         "id": "7392477f-4164-4028-a3ff-acd6d4bd2a82",
         "title": "Becas sin fronteras",
         "url": "https://becas-sin-fronteras.com/becas-para-latinoamericanos/",
-        "description": "",
-        "category": "EDUCATION",
-        "tags": [
-            "education"
-        ],
-        "createdAt": "2026-03-17T01:06:13.000000Z"
-    },
-    {
-        "id": "fc26cd8a-5120-42aa-bcd7-860550e17a9e",
-        "title": "Bee soft labs",
-        "url": "https://beesoftlabs.dev/es/inicio",
         "description": "",
         "category": "EDUCATION",
         "tags": [
@@ -4545,31 +4523,9 @@
         "createdAt": "2026-03-17T01:06:13.000000Z"
     },
     {
-        "id": "fa861635-486f-4121-94bc-1c17f653cf25",
-        "title": "Expresia",
-        "url": "https://www.expresia.com/developer-army",
-        "description": "",
-        "category": "JOBS",
-        "tags": [
-            "jobs"
-        ],
-        "createdAt": "2026-03-17T01:06:13.000000Z"
-    },
-    {
         "id": "473e78db-f920-4905-8bf5-85ff223368d9",
         "title": "Glassdoor",
         "url": "https://www.glassdoor.com/",
-        "description": "",
-        "category": "JOBS",
-        "tags": [
-            "jobs"
-        ],
-        "createdAt": "2026-03-17T01:06:13.000000Z"
-    },
-    {
-        "id": "f6096a85-f54b-42e6-b91a-3025e276e015",
-        "title": "Hilton",
-        "url": "https://jobs.hilton.com/us/en",
         "description": "",
         "category": "JOBS",
         "tags": [
@@ -5808,19 +5764,6 @@
         "createdAt": "2026-03-16T00:00:00.000000Z"
     },
     {
-        "id": "348234bb-3a4b-475e-b11f-2ae93e615230",
-        "description": "Fast and friendly serialization with advanced validation",
-        "tags": [
-            "python",
-            "serialization",
-            "validation"
-        ],
-        "category": "PROGRAMMING",
-        "title": "msgspec",
-        "url": "https://jcristharif.com/msgspec/",
-        "createdAt": "2026-03-16T00:00:00.000000Z"
-    },
-    {
         "id": "b8a22bf5-a00b-45d9-8443-48b210bec3cb",
         "description": "Software architecture is key in responding to dynamic market pressures.",
         "tags": [
@@ -6041,17 +5984,6 @@
         "id": "73f5ee02-d865-44ea-99de-3078ecbf7c7e",
         "title": "React Quill",
         "url": "https://www.npmjs.com/package/react-quill",
-        "description": "",
-        "category": "PROGRAMMING",
-        "tags": [
-            "react"
-        ],
-        "createdAt": "2026-03-17T01:10:07.000000Z"
-    },
-    {
-        "id": "43a145ae-2240-4942-a492-a03f6c3eba7d",
-        "title": "React Router",
-        "url": "https://reactrouter.com/en/main",
         "description": "",
         "category": "PROGRAMMING",
         "tags": [
